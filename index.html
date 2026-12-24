@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кофейня</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">Кофейня</a>
+      <nav class="nav">
+        <a href="#menu">Меню</a>
+        <a href="#gallery">Фото</a>
+        <a href="#form">Связь</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <h1>Кофе и выпечка</h1>
+          <p class="lead">Чашка кофе на каждый день и немного тепла в перерыве.</p>
+          <p>
+            <a class="btn" href="#menu">Меню</a>
+            <a class="btn btn-outline" href="#form">Написать</a>
+          </p>
+        </div>
+        <img src="images/hero.jpg" alt="Чашка кофе на столе">
+      </div>
+    </section>
+    <section class="section section-alt" id="menu">
+      <div class="container">
+        <h2>Меню</h2>
+        <div class="grid">
+          <div class="box">
+            <h3>Американо</h3>
+            <p>Эспрессо и вода</p>
+          </div>
+          <div class="box">
+            <h3>Капучино</h3>
+            <p>Эспрессо и молочная пена</p>
+          </div>
+          <div class="box">
+            <h3>Флэт уайт</h3>
+            <p>Плотный эспрессо и молоко</p>
+          </div>
+          <div class="box">
+            <h3>Круассан</h3>
+            <p>Свежая выпечка</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="coffee">
+      <div class="container coffee-grid">
+        <img src="images/interior.jpg" alt="Интерьер кофейни">
+        <div>
+          <h2>Атмосфера</h2>
+          <p>Тёплый свет, деревянные столы и спокойная обстановка. Удобно заглянуть на чашку кофе или посидеть с книгой.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <h2>Фото</h2>
+        <div class="grid grid-2">
+          <img src="images/menu.jpg" alt="Кофе и выпечка">
+          <img src="images/interior.jpg" alt="Зал кофейни">
+        </div>
+      </div>
+    </section>
+    <section class="section" id="form">
+      <div class="container">
+        <h2>Обратная связь</h2>
+        <form id="feedbackForm">
+          <label for="name">Имя</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit">Отправить</button>
+          <p id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="#home">Наверх</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
